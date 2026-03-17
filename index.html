@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>War Analytics 2026 - Global Conflict Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <!-- Embedded data to avoid CORS issues when opening as file:// -->
+    <script>
+        window.WarAnalyticsData = {"metadata":{"title":"War Analytics 2026 - Complete Dataset","description":"Real-time comprehensive war analytics combining breaking news and detailed encyclopedia information for 2026 conflicts","last_updated":"2026-03-17T08:05:31.928082","version":"2.0","sources":["France24","Wikipedia"],"statistics":{"total_records":142,"breaking_news":72,"encyclopedia_entries":70}},"breaking_news":{"count":72,"articles":[{"title":"Israeli forces kill four in a car in West Bank","link":"https://www.france24.com/en/israeli-forces-kill-four-in-a-car-in-west-bank","date":"2026-03-16T11:38:00+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/8398796a-2123-11f1-adbd-005056bfb2b6/w:720/p:16x9/EN-20260316-083831-084027-CS.jpg"},{"title":"Severe sandstorm sweeps through Gaza tent camps","link":"https://www.france24.com/en/video/20260315-severe-sandstorm-sweeps-through-gaza-tent-camps","date":"2026-03-15T17:41:03+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/3bafc692-208a-11f1-898c-005056bf30b7/w:720/p:16x9/EN-thumbnail-Gaza-sandstorm0.png"},{"title":"There's been a 'seismic' shift in US public opinion on Palestine: Historian Rashid Khalidi","link":"https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20260306-there-s-been-a-seismic-shift-in-us-public-opinion-on-palestine-historian-rashid-khalidi","date":"2026-03-06T19:25:34+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/581450b8-170d-11f1-bdbb-005056a90284/w:720/p:16x9/EN-NW-PKG-CLEAN-TETE-A-TETE-Rashid-Khalidi-AUBIN-Sophian.jpg"},{"title":"Israel to reopen Gaza aid crossing to allow 'gradual' entry of humanitarian aid","link":"https://www.france24.com/en/middle-east/20260303-israel-says-it-will-reopen-gaza-aid-crossing-to-allow-gradual-entry-of-humanitarian-aid","date":"2026-03-03T08:49:53+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/23c706a4-16d4-11f1-be11-005056a97e36/w:720/p:16x9/AP26033269215076.jpg"},{"title":"Israeli strikes kill five in Gaza as ceasefire faces strain","link":"https://www.france24.com/en/middle-east/20260227-five-killed-gaza-israeli-airstrike-ceasefire-strain","date":"2026-02-27T04:36:29+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/037ff3f2-0daf-11f1-8de3-005056a97e36/w:720/p:16x9/a384000f51642393053472ff600fcf870bcc25d2.jpg"},{"title":"Is a diplomatic solution with Iran achievable? 'I doubt it,' says Israel's ambassador to France","link":"https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20260226-is-a-diplomatic-solution-with-iran-achievable-i-doubt-it-israel-s-ambassador-to-france-says","date":"2026-02-26T18:41:34+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/c4eb0f1a-1334-11f1-8987-005056a97e36/w:720/p:16x9/FR-NW-PKG-CLEAN-EN-TETE-A-TETE-JOSHUA-ZARKA-AUBIN-Sophian-1.jpg"},{"title":"Is the Berlin Film Festival's leadership in trouble over anti-Israel speech?","link":"https://www.france24.com/en/tv-shows/press-review/20260226-is-the-berlin-film-festival-s-leadership-in-trouble-over-anti-israel-speech","date":"2026-02-26T12:32:48+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/f5aebe1e-1305-11f1-b7dd-005056bfb2b6/w:720/p:16x9/capture-147175007269a02dd59c8158-74605975.jpg"},{"title":"World Central Kitchen urges international community not to forget Ukraine and Gaza","link":"https://www.france24.com/en/tv-shows/spotlight/20260225-world-central-kitchen-calls-international-community-not-to-forget-kyiv","date":"2026-02-25T19:26:07+01:00","category":"Europe","image_url":"https://s.france24.com/media/display/f663868e-12f4-11f1-bf6f-005056bf30b7/w:720/p:16x9/capture-94199615869a0115198ccc7-78852044.jpg"},{"title":"Board-of-Peace : Trump says members have pledged $7bn to Gaza relief","link":"https://www.france24.com/en/board-of-peace-trump-says-members-have-pledged-7bn-to-gaza-relief","date":"2026-02-20T16:43:19+01:00","category":"Americas","image_url":"https://s.france24.com/media/display/99439ad0-0e70-11f1-a534-005056bfb2b6/w:720/p:16x9/EN-20260219-181703-182808-CS.jpg"},{"title":"No, this video does not prove Israel used a thermobaric bomb in Gaza","link":"https://www.france24.com/en/middle-east/20260219-video-israel-thermobaric-bomb-gaza-debunked","date":"2026-02-19T18:54:13+01:00","category":"War News","image_url":"https://s.france24.com/media/display/d673d276-0db7-11f1-ab58-005056bfb2b6/w:720/p:16x9/gaza-debunked.jpg"},{"title":"Trump launches 'Board of Peace' with pledges of aid, troops for Gaza","link":"https://www.france24.com/en/middle-east/20260219-trump-board-of-peace-opens-with-money-and-troops-for-gaza","date":"2026-02-19T02:05:20+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/1a81d04c-0dab-11f1-9d17-005056bfb2b6/w:720/p:16x9/eba699dd8c378d670259af4fe25d20ca19952627.jpg"},{"title":"Winter Olympics: Journalist criticised for comments about Israeli bobsledder","link":"https://www.france24.com/en/video/20260218-winter-olympics-journalist-criticised-for-comments-about-israeli-bobsledder","date":"2026-02-18T17:52:00+01:00","category":"Sport","image_url":"https://s.france24.com/media/display/e0e0e0f4-0cd2-11f1-bb77-005056bf30b7/w:720/p:16x9/vignette-Bobsleigh-isra%C3%A9lien0.png"},{"title":"Dozens of filmmakers slam Berlin Film Festival's 'silence' on Gaza","link":"https://www.france24.com/en/culture/20260217-filmmakers-condemn-berlin-film-festival-silence-gaza","date":"2026-02-17T23:42:26+01:00","category":"Culture","image_url":"https://s.france24.com/media/display/399a0c14-0631-11f1-a348-005056bf30b7/w:720/p:16x9/74d786f5f9d426b3da8b0142eb45ad7a0f581de8.jpg"},{"title":"IDF claims attacks were a response to ceasefire violations","link":"https://www.france24.com/en/idf-claims-attacks-were-a-response-to-ceasefire-violations","date":"2026-02-15T17:46:15+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/36389172-0a8b-11f1-8271-005056a90284/w:720/p:16x9/EN-20260215-170159-170619-CS.jpg"},{"title":"New Israeli strikes have hit Gaza, leaving at least 12 dead","link":"https://www.france24.com/en/new-israeli-strikes-have-hit-gaza-leaving-at-least-12-dead","date":"2026-02-15T17:44:04+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/86fbfcf8-0a8a-11f1-82d7-005056bf30b7/w:720/p:16x9/EN-20260215-160128-160311-CS.jpg"},{"title":"Israeli strikes kill at least 12, Gaza civil defence agency says","link":"https://www.france24.com/en/middle-east/20260215-gaza-s-civil-defense-agency-says-israeli-airstrikes-killed-12","date":"2026-02-15T14:59:13+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/5eec1418-0a7c-11f1-a4dc-005056bf30b7/w:720/p:16x9/7fb92eeb1dfab41be9cb862f159047f724fdee1d.jpg"},{"title":"Israeli airstrikes kill 11 Palestinians","link":"https://www.france24.com/en/israeli-airstrikes-kill-11-palestinians","date":"2026-02-15T11:24:51+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/87899a0a-0a57-11f1-b8fc-005056bfb2b6/w:720/p:16x9/EN-20260215-110120-110509-CS.jpg"},{"title":"Gaza: Radio station hit the airwaves amid war","link":"https://www.france24.com/en/gaza-radio-station-hit-the-airwaves-amid-war","date":"2026-02-14T17:43:47+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/587edaa2-09c3-11f1-8032-005056a97e36/w:720/p:16x9/EN-20260214-170926-171111-CS.jpg"},{"title":"Writing for survival: Gaza author dares to hope against the odds","link":"https://www.france24.com/en/middle-east/20260214-writing-for-survival-gaza-author-dares-to-hope-against-the-odds","date":"2026-02-14T09:42:06+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/cbacdb28-07fc-11f1-8fb4-005056a97e36/w:720/p:16x9/000-834U8HD.jpg"},{"title":"Arundhati Roy boycotts Berlin fest premiere of her revamped 1980s cult classic – the film shows why","link":"https://www.france24.com/en/culture/20260213-arundhati-roy-boycotts-berlin-fest-premier-of-her-revamped-1980s-cult-classic-the-film-shows-why","date":"2026-02-13T20:17:45+01:00","category":"Culture","image_url":"https://s.france24.com/media/display/f7fee904-08fc-11f1-9d3a-005056a97e36/w:720/p:16x9/main-57.jpeg"},{"title":"UK's decision to ban Palestine Action as terrorist group was unlawful, court rules","link":"https://www.france24.com/en/europe/20260213-uk-s-decision-to-ban-palestine-action-as-terrorist-group-was-unlawful-court-rules","date":"2026-02-13T11:49:42+01:00","category":"Europe","image_url":"https://s.france24.com/media/display/6666f75a-08c7-11f1-93d2-005056a90284/w:720/p:16x9/AP25328528982116.jpg"},{"title":"No, the UN's Francesca Albanese did not call Israel 'the common enemy of humanity'","link":"https://www.france24.com/en/tv-shows/truth-or-fake/20260212-no-the-un-s-francesca-albanese-did-not-call-israel-the-common-enemy-of-humanity","date":"2026-02-12T21:36:56+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/b439c122-0851-11f1-a128-005056a97e36/w:720/p:16x9/Anglais-2026-02-12T19-45-32-015Z.jpg"},{"title":"UN's Albanese slams 'shameful and defamatory' anti-Semitism accusations against her","link":"https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20260211-un-s-albanese-slams-shameful-and-defamatory-anti-semitism-accusations-against-her","date":"2026-02-11T16:47:25+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/afc71bd0-0743-11f1-842a-005056bfb2b6/w:720/p:16x9/11-02-2026-12-13-ING31.jpg"},{"title":"Stepping into the light: Yael Naim's personal and artistic evolution","link":"https://www.france24.com/en/tv-shows/arts24/20260210-stepping-into-the-light-yael-naim-s-personal-and-artistic-evolution","date":"2026-02-10T19:10:40+01:00","category":"Culture","image_url":"https://s.france24.com/media/display/d93417be-0678-11f1-8d2a-005056bfb2b6/w:720/p:16x9/CULTURE-10-02-2026-11-00-ING26-CLEAN-A-frame-115723.jpeg"},{"title":"'Our families and homeland are there': Palestinians return to a devastated Gaza","link":"https://www.france24.com/en/video/20260210-our-families-and-homeland-are-there-palestinians-return-to-a-devastated-gaza","date":"2026-02-10T12:39:25+01:00","category":"War News","image_url":"https://s.france24.com/media/display/25b8a196-0673-11f1-b6c4-005056a97e36/w:720/p:16x9/EN-20260210-103716-103905-CS.jpg"},{"title":"Palestinians return to Gaza after long-awaited Rafah reopening","link":"https://www.france24.com/en/video/20260210-palestinians-return-to-gaza-after-long-awaited-rafah-reopening","date":"2026-02-10T11:32:36+01:00","category":"War News","image_url":"https://s.france24.com/media/display/6a826e48-0668-11f1-b135-005056a90284/w:720/p:16x9/EN-20260210-101525-101751-CS.jpg"},{"title":"The week in pictures: Winter Olympics open in Milan, storms flood Spain and Israel batters Gaza","link":"https://www.france24.com/en/culture/20260208-the-week-in-pictures-winter-olympics-open-in-milan-storms-flood-spain-and-israel-batters-gaza","date":"2026-02-08T13:34:59+01:00","category":"Culture","image_url":"https://s.france24.com/media/display/24ab7f54-0442-11f1-9136-005056a97e36/w:720/p:16x9/AP26037696690988.jpg"},{"title":"No food, no shelter, no money: the daily fight for survival in Gaza","link":"https://www.france24.com/en/middle-east/20260206-no-food-no-shelter-no-money-daily-fight-for-survival-gaza","date":"2026-02-06T14:14:27+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/9bf110ae-0282-11f1-8d98-005056a90284/w:720/p:16x9/AP26031398528190.jpg"},{"title":"Israeli strikes kill at least 24 in Gaza","link":"https://www.france24.com/en/israeli-strikes-kill-at-least-24-in-gaza","date":"2026-02-05T11:06:32+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/23612da4-0278-11f1-a60b-005056bf30b7/w:720/p:16x9/EN-20260205-101520-101653-CS.jpg"},{"title":"IDF strikes in Gaza kill 24 as Israel and Hamas trade ceasefire violation accusations","link":"https://www.france24.com/en/middle-east/20260204-idf-strikes-gaza-kill-at-least-21-israel-and-hamas-trade-ceasefire-violation-accusations","date":"2026-02-04T14:50:52+01:00","category":"Middle East","image_url":"https://s.france24.com/media/display/9651f878-01cb-11f1-854b-005056a90284/w:720/p:16x9/AP26035383897840-1.jpg"}]},"encyclopedia":{"count":70,"articles":[{"title":"Prelude to the 2026 Iran war","url":"https://en.wikipedia.org/wiki/Prelude_to_the_2026_Iran_war","content":"Tensions between Iran and the United States over Iran's nuclear program began to intensify in January 2026.","image_count":5},{"title":"List of aviation shootdowns and accidents during the Twelve-Day War","url":"https://en.wikipedia.org/wiki/List_of_aviation_shootdowns_and_accidents_during_the_Twelve-Day_War","content":"This is a list of aviation shootdowns and accidents during the Twelve-Day War based on visual evidence.","image_count":5},{"title":"Economic impact of the 2026 Iran war","url":"https://en.wikipedia.org/wiki/Economic_impact_of_the_2026_Iran_war","content":"The US–Israeli military strikes on Iran beginning 28 February 2026 had global and regional economic consequences.","image_count":5},{"title":"List of attacks during the 2026 Iran war","url":"https://en.wikipedia.org/wiki/List_of_attacks_during_the_2026_Iran_war","content":"This is a list of airstrikes and bombardments during the 2026 Iran war.","image_count":5},{"title":"2026 Iran war regional mobilizations","url":"https://en.wikipedia.org/wiki/2026_Iran_war_regional_mobilizations","content":"In response to the Iranian strikes during the 2026 Iran war, several surrounding nations began military mobilizations.","image_count":5},{"title":"China and Russia in the 2026 Iran war","url":"https://en.wikipedia.org/wiki/China_and_Russia_in_the_2026_Iran_war","content":"The involvement of China and Russia in the 2026 Iran war encompassed diplomatic and logistical actions.","image_count":1},{"title":"2026 Iranian strikes on Bahrain","url":"https://en.wikipedia.org/wiki/2026_Iranian_strikes_on_Bahrain","content":"On 28 February 2026, following the initial strikes, Iran conducted retaliatory missile and drone strikes on Bahrain.","image_count":5},{"title":"Palestine Action","url":"https://en.wikipedia.org/wiki/Palestine_Action","content":"Palestine Action is a British pro-Palestinian direct action network founded in 2020.","image_count":5},{"title":"2026 Kurdish–Iranian crisis","url":"https://en.wikipedia.org/wiki/2026_Kurdish–Iranian_crisis","content":"The 2026 Kurdish–Iranian crisis refers to intensified political and armed activity by Kurds in Iran.","image_count":5},{"title":"2026 in Iran","url":"https://en.wikipedia.org/wiki/2026_in_Iran","content":"Events in the year 2026 in Iran.","image_count":4},{"title":"Armed conflict for control of the favelas","url":"https://en.wikipedia.org/wiki/Armed_conflict_for_control_of_the_favelas","content":"The armed conflict for control of the favelas is an ongoing conflict in Brazil.","image_count":5},{"title":"From the river to the sea","url":"https://en.wikipedia.org/wiki/From_the_river_to_the_sea","content":"A political slogan that refers to the area between the Jordan River and the Mediterranean Sea.","image_count":5}]}};
+    </script>
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <header class="header">
+            <div class="header-content">
+                <h1>⚔️ War Analytics 2026</h1>
+                <p class="subtitle">Real-time Global Conflict Tracking & Strategic Analysis</p>
+                <div class="header-meta">
+                    <span class="meta-item">📊 <strong id="totalConflicts">--</strong> Active Conflicts</span>
+                    <span class="meta-item">📰 <strong id="totalNews">--</strong> News Reports</span>
+                    <span class="meta-item">📚 <strong id="totalEncyclopedia">--</strong> References</span>
+                    <span class="meta-item">🔄 Last Updated: <strong id="lastUpdated">--</strong></span>
+                </div>
+            </div>
+        </header>
+
+        <!-- CONTROL PANEL -->
+        <section class="control-panel">
+            <div class="filter-group">
+                <label for="categoryFilter">Filter by Region:</label>
+                <select id="categoryFilter">
+                    <option value="">All Regions</option>
+                    <option value="Middle East">Middle East</option>
+                    <option value="Europe">Europe</option>
+                    <option value="Americas">Americas</option>
+                    <option value="Asia">Asia</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="dateRangeFilter">Time Period:</label>
+                <select id="dateRangeFilter">
+                    <option value="">All Time</option>
+                    <option value="7">Last 7 Days</option>
+                    <option value="30">Last 30 Days</option>
+                    <option value="90">Last 90 Days</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="conflictTypeFilter">Conflict Type:</label>
+                <select id="conflictTypeFilter">
+                    <option value="">All Types</option>
+                    <option value="news">Breaking News</option>
+                    <option value="encyclopedia">Reference Material</option>
+                </select>
+            </div>
+
+            <button id="resetFilters" class="btn-reset">🔄 Reset Filters</button>
+        </section>
+
+        <!-- MAIN DASHBOARD GRID -->
+        <div class="dashboard-grid">
+            <!-- SECTION 1: OVERVIEW METRICS -->
+            <section class="dashboard-section full-width">
+                <h2>📊 Key Metrics Dashboard</h2>
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-icon">🔴</div>
+                        <div class="metric-content">
+                            <div class="metric-label">Critical Incidents</div>
+                            <div class="metric-value" id="criticalIncidents">0</div>
+                            <div class="metric-sublabel">Last 30 days</div>
+                        </div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-icon">📍</div>
+                        <div class="metric-content">
+                            <div class="metric-label">Active Regions</div>
+                            <div class="metric-value" id="activeRegions">0</div>
+                            <div class="metric-sublabel">Conflict hotspots</div>
+                        </div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-icon">📈</div>
+                        <div class="metric-content">
+                            <div class="metric-label">Trend Indicator</div>
+                            <div class="metric-value" style="color: #ff6b6b;" id="trendIndicator">↑ Rising</div>
+                            <div class="metric-sublabel">7-day comparison</div>
+                        </div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-icon">🎯</div>
+                        <div class="metric-content">
+                            <div class="metric-label">Severity Score</div>
+                            <div class="metric-value" id="severityScore">0/100</div>
+                            <div class="metric-sublabel">Composite rating</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 2: REGIONAL DISTRIBUTION -->
+            <section class="dashboard-section">
+                <h2>🗺️ Regional Distribution</h2>
+                <div class="chart-container">
+                    <canvas id="regionChart"></canvas>
+                </div>
+                <div class="chart-legend" id="regionLegend"></div>
+            </section>
+
+            <!-- SECTION 3: TEMPORAL TRENDS -->
+            <section class="dashboard-section">
+                <h2>📅 Temporal Trends (Last 30 Days)</h2>
+                <div class="chart-container">
+                    <canvas id="timelineChart"></canvas>
+                </div>
+            </section>
+
+            <!-- SECTION 4: CONFLICT INTENSITY HEATMAP -->
+            <section class="dashboard-section full-width">
+                <h2>🔥 Conflict Intensity by Region</h2>
+                <div class="heatmap-container" id="heatmapContainer"></div>
+            </section>
+
+            <!-- SECTION 5: STRATEGY INSIGHTS -->
+            <section class="dashboard-section full-width">
+                <h2>🎯 Strategic Insights & Predictive Analysis</h2>
+                <div class="insights-grid">
+                    <div class="insight-card" id="insightContainer"></div>
+                </div>
+            </section>
+
+            <!-- SECTION 6: NEWS TIMELINE -->
+            <section class="dashboard-section full-width">
+                <h2>📰 Recent News Timeline</h2>
+                <div class="timeline-controls">
+                    <button id="expandAllNews" class="btn-small">Expand All</button>
+                    <button id="collapseAllNews" class="btn-small">Collapse All</button>
+                </div>
+                <div class="news-timeline" id="newsTimeline"></div>
+            </section>
+
+            <!-- SECTION 7: ENCYCLOPEDIA REFERENCES -->
+            <section class="dashboard-section full-width">
+                <h2>📚 Encyclopedia References</h2>
+                <div class="references-container" id="referencesContainer"></div>
+            </section>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>War Analytics 2026 © 2026 | Data Sources: France24, Wikipedia | Real-time Updates Every 6 Hours</p>
+            <p>⚠️ Disclaimer: Information presented for analytical and educational purposes.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

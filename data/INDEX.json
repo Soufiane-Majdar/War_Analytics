@@ -1,0 +1,38 @@
+{
+  "files": {
+    "complete": {
+      "path": "war_analytics_complete.json",
+      "size": "520.91 KB",
+      "description": "Complete dataset with all details",
+      "use_case": "Full application with all features"
+    },
+    "lightweight": {
+      "path": "war_analytics_lite.json",
+      "size": "39.28 KB",
+      "description": "Optimized for fast loading",
+      "use_case": "Mobile and slow connections"
+    },
+    "api": {
+      "path": "api.json",
+      "size": "20.46 KB",
+      "description": "API response format",
+      "use_case": "Frontend framework integration"
+    },
+    "news_only": {
+      "path": "news.json",
+      "description": "France24 breaking news only"
+    },
+    "encyclopedia": {
+      "path": "encyclopedia.json",
+      "description": "Wikipedia articles only"
+    },
+    "wikipedia_detailed": {
+      "path": "wikipedia_detailed.json",
+      "size": "455 KB",
+      "description": "Raw Wikipedia articles with full content"
+    }
+  },
+  "recommended": "Use war_analytics_lite.json for GitHub Pages deployment",
+  "update_frequency": "Daily",
+  "last_generated": "2026-03-17T08:05:31.944634"
+}

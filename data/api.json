@@ -1,0 +1,286 @@
+{
+  "status": "success",
+  "timestamp": "2026-03-17T08:05:31.943402",
+  "data": {
+    "stats": {
+      "total_articles": 142,
+      "news_articles": 72,
+      "encyclopedia_entries": 70,
+      "last_updated": "2026-03-17T08:05:31.943421"
+    },
+    "news": [
+      {
+        "source": "France24",
+        "title": "Israeli forces kill four in a car in West Bank",
+        "link": "https://www.france24.com/en/israeli-forces-kill-four-in-a-car-in-west-bank",
+        "date": "2026-03-16T11:38:00+01:00",
+        "category": "Middle East",
+        "image_url": "https://s.france24.com/media/display/8398796a-2123-11f1-adbd-005056bfb2b6/w:720/p:16x9/EN-20260316-083831-084027-CS.jpg",
+        "alt_text": "Israeli forces kill four in a car in West Bank",
+        "scraped_at": "2026-03-17T07:53:22.676980",
+        "type": "news"
+      },
+      {
+        "source": "France24",
+        "title": "Severe sandstorm sweeps through Gaza tent camps",
+        "link": "https://www.france24.com/en/video/20260315-severe-sandstorm-sweeps-through-gaza-tent-camps",
+        "date": "2026-03-15T17:41:03+01:00",
+        "category": "Middle East",
+        "image_url": "https://s.france24.com/media/display/3bafc692-208a-11f1-898c-005056bf30b7/w:720/p:16x9/EN-thumbnail-Gaza-sandstorm0.png",
+        "alt_text": "Severe sandstorm sweeps through Gaza tent camps",
+        "scraped_at": "2026-03-17T07:53:22.677120",
+        "type": "news"
+      },
+      {
+        "source": "France24",
+        "title": "There's been a 'seismic' shift in US public opinion on Palestine: Historian Rashid Khalidi",
+        "link": "https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20260306-there-s-been-a-seismic-shift-in-us-public-opinion-on-palestine-historian-rashid-khalidi",
+        "date": "2026-03-06T19:25:34+01:00",
+        "category": "Middle East",
+        "image_url": "https://s.france24.com/media/display/581450b8-170d-11f1-bdbb-005056a90284/w:720/p:16x9/EN-NW-PKG-CLEAN-TETE-A-TETE-Rashid-Khalidi-AUBIN-Sophian.jpg",
+        "alt_text": "TÊTE À TÊTE",
+        "scraped_at": "2026-03-17T07:53:22.677248",
+        "type": "news"
+      },
+      {
+        "source": "France24",
+        "title": "Israel to reopen Gaza aid crossing to allow 'gradual' entry of humanitarian aid",
+        "link": "https://www.france24.com/en/middle-east/20260303-israel-says-it-will-reopen-gaza-aid-crossing-to-allow-gradual-entry-of-humanitarian-aid",
+        "date": "2026-03-03T08:49:53+01:00",
+        "category": "Middle East",
+        "image_url": "https://s.france24.com/media/display/23c706a4-16d4-11f1-be11-005056a97e36/w:720/p:16x9/AP26033269215076.jpg",
+        "alt_text": "Vehicles transporting Palestinian patients travel from Khan Younis toward the Kerem Shalom crossing as they leave the Gaza Strip for medical treatment abroad, on February 2, 2026",
+        "scraped_at": "2026-03-17T07:53:22.677357",
+        "type": "news"
+      },
+      {
+        "source": "France24",
+        "title": "Israeli strikes kill five in Gaza as ceasefire faces strain",
+        "link": "https://www.france24.com/en/middle-east/20260227-five-killed-gaza-israeli-airstrike-ceasefire-strain",
+        "date": "2026-02-27T04:36:29+01:00",
+        "category": "Middle East",
+        "image_url": "https://s.france24.com/media/display/037ff3f2-0daf-11f1-8de3-005056a97e36/w:720/p:16x9/a384000f51642393053472ff600fcf870bcc25d2.jpg",
+        "alt_text": "Palestinians shop at the foot of a destroyed building in the Zawiya market, Gaza, on February 18, 2026, during the first days of the holy month of Ramadan",
+        "scraped_at": "2026-03-17T07:53:22.677470",
+        "type": "news"
+      },
+      {
+        "source": "France24",
+        "title": "Is a diplomatic solution with Iran achievable? 'I doubt it,' says Israel's ambassador to France",
+        "link": "https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20260226-is-a-diplomatic-solution-with-iran-achievable-i-doubt-it-israel-s-ambassador-to-france-says",
+        "date": "2026-02-26T18:41:34+01:00",
+        "category": "Middle East",
+        "image_url": "https://s.france24.com/media/display/c4eb0f1a-1334-11f1-8987-005056a97e36/w:720/p:16x9/FR-NW-PKG-CLEAN-EN-TETE-A-TETE-JOSHUA-ZARKA-AUBIN-Sophian-1.jpg",
+        "alt_text": "Israel's ambassador to France speaking to FRANCE 24;",
+        "scraped_at": "2026-03-17T07:53:22.677585",
+        "type": "news"
+      },
+      {
+        "source": "France24",
+        "title": "Is the Berlin Film Festival's leadership in trouble over anti-Israel speech?",
+        "link": "https://www.france24.com/en/tv-shows/press-review/20260226-is-the-berlin-film-festival-s-leadership-in-trouble-over-anti-israel-speech",
+        "date": "2026-02-26T12:32:48+01:00",
+        "category": "Middle East",
+        "image_url": "https://s.france24.com/media/display/f5aebe1e-1305-11f1-b7dd-005056bfb2b6/w:720/p:16x9/capture-147175007269a02dd59c8158-74605975.jpg",
+        "alt_text": "PRESS REVIEW",
+        "scraped_at": "2026-03-17T07:53:22.677737",
+        "type": "news"
+      },
+      {
+        "source": "France24",
+        "title": "World Central Kitchen urges international community not to forget Ukraine and Gaza",
+        "link": "https://www.france24.com/en/tv-shows/spotlight/20260225-world-central-kitchen-calls-international-community-not-to-forget-kyiv",
+        "date": "2026-02-25T19:26:07+01:00",
+        "category": "Europe",
+        "image_url": "https://s.france24.com/media/display/f663868e-12f4-11f1-bf6f-005056bf30b7/w:720/p:16x9/capture-94199615869a0115198ccc7-78852044.jpg",
+        "alt_text": "SPOTLIGHT",
+        "scraped_at": "2026-03-17T07:53:22.677853",
+        "type": "news"
+      },
+      {
+        "source": "France24",
+        "title": "Board-of-Peace : Trump says members have pledged $7bn to Gaza relief",
+        "link": "https://www.france24.com/en/board-of-peace-trump-says-members-have-pledged-7bn-to-gaza-relief",
+        "date": "2026-02-20T16:43:19+01:00",
+        "category": "Americas",
+        "image_url": "https://s.france24.com/media/display/99439ad0-0e70-11f1-a534-005056bfb2b6/w:720/p:16x9/EN-20260219-181703-182808-CS.jpg",
+        "alt_text": "Board-of-Peace : Trump says members have pledged $7bn to Gaza relief",
+        "scraped_at": "2026-03-17T07:53:22.678006",
+        "type": "news"
+      },
+      {
+        "source": "France24",
+        "title": "No, this video does not prove Israel used a thermobaric bomb in Gaza",
+        "link": "https://www.france24.com/en/middle-east/20260219-video-israel-thermobaric-bomb-gaza-debunked",
+        "date": "2026-02-19T18:54:13+01:00",
+        "category": "War News",
+        "image_url": "https://s.france24.com/media/display/d673d276-0db7-11f1-ab58-005056bfb2b6/w:720/p:16x9/gaza-debunked.jpg",
+        "alt_text": "This video, posted on February 12, 2026, does not show the explosion of a thermobaric bomb in Gaza.",
+        "scraped_at": "2026-03-17T07:53:22.678131",
+        "type": "news"
+      },
+      {
+        "source": "France24",
+        "title": "Trump launches 'Board of Peace' with pledges of aid, troops for Gaza",
+        "link": "https://www.france24.com/en/middle-east/20260219-trump-board-of-peace-opens-with-money-and-troops-for-gaza",
+        "date": "2026-02-19T02:05:20+01:00",
+        "category": "Middle East",
+        "image_url": "https://s.france24.com/media/display/1a81d04c-0dab-11f1-9d17-005056bfb2b6/w:720/p:16x9/eba699dd8c378d670259af4fe25d20ca19952627.jpg",
+        "alt_text": "US President Donald Trump is touting his Board of Peace as a major global force.",
+        "scraped_at": "2026-03-17T07:53:22.678245",
+        "type": "news"
+      },
+      {
+        "source": "France24",
+        "title": "Winter Olympics: Journalist criticised for comments about Israeli bobsledder",
+        "link": "https://www.france24.com/en/video/20260218-winter-olympics-journalist-criticised-for-comments-about-israeli-bobsledder",
+        "date": "2026-02-18T17:52:00+01:00",
+        "category": "Sport",
+        "image_url": "https://s.france24.com/media/display/e0e0e0f4-0cd2-11f1-bb77-005056bf30b7/w:720/p:16x9/vignette-Bobsleigh-isra%C3%A9lien0.png",
+        "alt_text": "Winter Olympics: Journalist criticised for comments about Israeli bobsledder",
+        "scraped_at": "2026-03-17T07:53:22.678358",
+        "type": "news"
+      },
+      {
+        "source": "France24",
+        "title": "Dozens of filmmakers slam Berlin Film Festival's ‘silence’ on Gaza",
+        "link": "https://www.france24.com/en/culture/20260217-filmmakers-condemn-berlin-film-festival-silence-gaza",
+        "date": "2026-02-17T23:42:26+01:00",
+        "category": "Culture",
+        "image_url": "https://s.france24.com/media/display/399a0c14-0631-11f1-a348-005056bf30b7/w:720/p:16x9/74d786f5f9d426b3da8b0142eb45ad7a0f581de8.jpg",
+        "alt_text": "Tricia Tuttle is in her second year at the helm of the prestigious Berlin Film Festival",
+        "scraped_at": "2026-03-17T07:53:22.678473",
+        "type": "news"
+      },
+      {
+        "source": "France24",
+        "title": "IDF claims attacks were a response to ceasefire violations",
+        "link": "https://www.france24.com/en/idf-claims-attacks-were-a-response-to-ceasefire-violations",
+        "date": "2026-02-15T17:46:15+01:00",
+        "category": "Middle East",
+        "image_url": "https://s.france24.com/media/display/36389172-0a8b-11f1-8271-005056a90284/w:720/p:16x9/EN-20260215-170159-170619-CS.jpg",
+        "alt_text": "IDF claims attacks were a response to ceasefire violations",
+        "scraped_at": "2026-03-17T07:53:22.678583",
+        "type": "news"
+      },
+      {
+        "source": "France24",
+        "title": "New Israeli strikes have hit Gaza, leaving at least 12 dead",
+        "link": "https://www.france24.com/en/new-israeli-strikes-have-hit-gaza-leaving-at-least-12-dead",
+        "date": "2026-02-15T17:44:04+01:00",
+        "category": "Middle East",
+        "image_url": "https://s.france24.com/media/display/86fbfcf8-0a8a-11f1-82d7-005056bf30b7/w:720/p:16x9/EN-20260215-160128-160311-CS.jpg",
+        "alt_text": "New Israeli strikes have hit Gaza, leaving at least 12 dead",
+        "scraped_at": "2026-03-17T07:53:22.678715",
+        "type": "news"
+      }
+    ],
+    "encyclopedia": [
+      {
+        "title": "Prelude to the 2026 Iran war",
+        "url": "https://en.wikipedia.org/wiki/Prelude_to_the_2026_Iran_war",
+        "summary": "Tensions betweenIranand theUnited StatesoverIran's nuclear programbegan to intensify in January 2026 amid Iran's ongoingmassacres of Iranian civiliansfollowing the2025–2026 Iranian protests.The United States began amassing air and naval assets in the region at a level not seen since the outset of the2003 invasion of Iraq. The U.S. government signaled that airstrikes remained an option, emphasizing that all responses were under consideration while maintaining that diplomacy was still preferred.Re",
+        "sections": 0,
+        "has_images": true
+      },
+      {
+        "title": "List of aviation shootdowns and accidents during the Twelve-Day War",
+        "url": "https://en.wikipedia.org/wiki/List_of_aviation_shootdowns_and_accidents_during_the_Twelve-Day_War",
+        "summary": "This is alist of aviation shootdowns and accidents during theTwelve-Day Warbased on visual evidence or official self-admision from involved parties. It includes provenhelicopters,fixed-wing aircraftand militarydrones(UCAVs).",
+        "sections": 0,
+        "has_images": true
+      },
+      {
+        "title": "United States strikes on alleged drug traffickers during Operation Southern Spear",
+        "url": "https://en.wikipedia.org/wiki/United_States_strikes_on_alleged_drug_traffickers_during_Operation_Southern_Spear",
+        "summary": "The United States military began executingairstrikeson vessels in theCaribbean Seain September 2025, described by theadministration of President Donald Trumpas part of an effort to fight theflow of illicit drugs from Latin Americato the US. In October, the strikes expanded to include vessels in the EasternPacific Ocean. The Trump administration has alleged, without producing public evidence, that the vessels were operated by groups it designated asnarcoterrorists, including the Venezuelan crimin",
+        "sections": 0,
+        "has_images": true
+      },
+      {
+        "title": "China and Russia in the 2026 Iran war",
+        "url": "https://en.wikipedia.org/wiki/China_and_Russia_in_the_2026_Iran_war",
+        "summary": "The involvement ofChinaandRussiain the2026 Iran warencompassed a range of diplomatic, intelligence, and logistical actions amid the conflict that began with coordinated airstrikes by Israel and the United States against Iran on 28 February 2026. Both countries maintained longstanding partnerships with Iran, including economic ties and military cooperation, but their responses to the war highlighted strategic caution rather than direct military intervention. Russia provided intelligence support t",
+        "sections": 0,
+        "has_images": true
+      },
+      {
+        "title": "2026 Iranian strikes on Bahrain",
+        "url": "https://en.wikipedia.org/wiki/2026_Iranian_strikes_on_Bahrain",
+        "summary": "On 28 February 2026, following the initial strikes during the2026 Iran war,Iranconducted retaliatory missile and drone strikes onBahrain, hitting multiple buildings in the capitalManamaincluding the district ofJuffair, where theUS Navy's 5th Fleetis headquartered atNaval Support Activity Bahrain. As of 11 March 2026, two deaths and more than 50 people have been injured in Bahrain since the start of the war. On 28 February 2026,a joint missile operationwas coordinated by theUnited StatesandIsrael",
+        "sections": 0,
+        "has_images": true
+      },
+      {
+        "title": "Palestine Square Countdown Clock",
+        "url": "https://en.wikipedia.org/wiki/Palestine_Square_Countdown_Clock",
+        "summary": "Palestine Square Countdown Clock(Persian:ساعت شمار میدان فلسطین) is adigital clocklocated inTehran's Palestine Square, Iran. The clockcounts downthe putative days to the predicteddestruction of the state of Israel. It was unveiled onQuds Dayin June 2017. In June 2017, coinciding with the annual Quds Day rallies, Iran unveiled a large digital clock in Palestine Square.The clock was programmed to count down from 8,411 days, corresponding to a 2015 statement by Supreme Leader AyatollahAli Khamenei,",
+        "sections": 0,
+        "has_images": true
+      },
+      {
+        "title": "2026 FIFA World Cup qualification (inter-confederation play-offs)",
+        "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_(inter-confederation_play-offs)",
+        "summary": "Theinter-confederation play-offsof the2026 FIFA World Cup qualificationtournament (officially named theFIFA World Cup 2026 Play-Off Tournament) will determine two qualification spots for the2026 FIFA World Cup, to be played in Canada, Mexico, and the United States.The play-offs will take place on 26 and 31 March 2026 at two venues in Mexico. The slot allocation for the inter-confederation play-offs was confirmed by theFIFA Councilin 2017. Each confederation received one play-off slot, exceptUEFA",
+        "sections": 0,
+        "has_images": true
+      },
+      {
+        "title": "Economic impact of the 2026 Iran war",
+        "url": "https://en.wikipedia.org/wiki/Economic_impact_of_the_2026_Iran_war",
+        "summary": "TheUS–Israeli military strikesonIranbeginning 28 February 2026, and Iran's subsequent retaliatory actions, had global and regional economic consequences. The conflict led to immediate surges inoilandgas prices, widespread disruptions in aviation and tourism, declines in stock markets, and heightened volatility in financial markets.Analysts projected potential global inflation increases and risks of recession if disruptions persisted, particularly throughclosuresof key shipping routes like theStr",
+        "sections": 0,
+        "has_images": true
+      },
+      {
+        "title": "List of attacks during the 2026 Iran war",
+        "url": "https://en.wikipedia.org/wiki/List_of_attacks_during_the_2026_Iran_war",
+        "summary": "This is a list ofairstrikesandbombardmentsduring the2026 Iran war. The strikes began on 28 February 2026, when Israel and the United States attacked targets acrossIran, codenamed Operation Roaring Lionin Israel and Operation Epic Fury in the United States. Iranian attacks killed one person and injured 32 in Kuwait. The IRGC claimed that it struck theUSSAbraham Lincolnwith four missiles.USCENTCOMhas stated that the carrier was not struck and asserted that it is fully operational. On March 11, 202",
+        "sections": 0,
+        "has_images": true
+      },
+      {
+        "title": "2026",
+        "url": "https://en.wikipedia.org/wiki/2026",
+        "summary": "2026(MMXXVI) is the current year, and is acommon year starting on Thursdayof theGregorian calendar, the 2026th year of theCommon Era(CE) andAnno Domini(AD) designations, the 26th  year of the3rd millenniumand the21st century, and the  7th   year of the2020sdecade. The year began with escalating crises and conflicts in the Americas and the Middle East. In January, the United States launched amilitary operationin Venezuela and captured sittingPresidentNicolás Maduro. The intervention led to ablock",
+        "sections": 0,
+        "has_images": true
+      },
+      {
+        "title": "Armed conflict for control of the favelas",
+        "url": "https://en.wikipedia.org/wiki/Armed_conflict_for_control_of_the_favelas",
+        "summary": "Thearmed conflict for control of the favelas(also known as the \"civil conflict for control of the favelas\") is an ongoing conflict fought mainly betweenpolice militias,drug cartelsand federal (or state) security forces in Brazil. Organized crime is intrinsically intertwined withGreater Rio de Janeiro's history, growing with the development of the cities zones and theirfavelas. Rio de Janeiro is unique in that it has some of its wealthiest, tourist-driven communities located nearby neighborhoods ",
+        "sections": 0,
+        "has_images": true
+      },
+      {
+        "title": "Domestic military deployments by the second Trump administration",
+        "url": "https://en.wikipedia.org/wiki/Domestic_military_deployments_by_the_second_Trump_administration",
+        "summary": "During hissecond presidency,Donald Trumpordered deployments ofNational Guardtroops to select U.S. cities in 2025 and certain deployments have continued into 2026. Trump has given multiple explanations for the deployments, saying they are officially part of crackdowns on protests, civil unrest,crime,homelessness, andillegal immigration. The actions targetedDemocratic Party-led cities and sparked significant controversy, with critics labeling them asabuses of powerand potential violations of laws ",
+        "sections": 0,
+        "has_images": true
+      },
+      {
+        "title": "List of aviation shootdowns and accidents during the 2026 Iran war",
+        "url": "https://en.wikipedia.org/wiki/List_of_aviation_shootdowns_and_accidents_during_the_2026_Iran_war",
+        "summary": "This is alist of aviation shootdowns, incidents and accidents during the2026 Iran warbased on visual evidence or official self-admision from involved parties. It includes provenhelicopters,fixed-wing aircraftandmilitary drones (UCAVs)losses.",
+        "sections": 0,
+        "has_images": true
+      },
+      {
+        "title": "2026 Kurdish–Iranian crisis",
+        "url": "https://en.wikipedia.org/wiki/2026_Kurdish–Iranian_crisis",
+        "summary": "The2026 Kurdish–Iranian crisisrefers to a period of intensified political and armed activity byKurds in Iran, and parties representing them, in early 2026 to achieveself-determination. Major Iranian Kurdish parties called forgeneral strikesduring the2025–2026 Iranian protests, which were largely observed by the Kurdish population,carried out limitedinsurgentoperations, and formally united under theCoalition of Political Forces of Iranian Kurdistan(CPFIK), amid aperiod of political instabilityand",
+        "sections": 0,
+        "has_images": true
+      },
+      {
+        "title": "Palestine Action",
+        "url": "https://en.wikipedia.org/wiki/Palestine_Action",
+        "summary": "Palestine Actionis a Britishpro-Palestiniandirect action network. Founded in 2020 with the stated goal of ending global participation in Israel's \"genocidalandapartheid regime\",the organisation also became active in theGaza war protests in the United Kingdom, in the wake of the ongoingGaza genocide. It is currentlyproscribedas a terrorist group under theTerrorism Act 2000, making membership or support for it a criminal offence. The group usesdirect actionto disrupt the UKarms industry, which it ",
+        "sections": 0,
+        "has_images": true
+      }
+    ]
+  }
+}
